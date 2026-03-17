@@ -1,0 +1,32 @@
+name: gw182
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+
+  # Core scientific stack
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+
+  # Bio / structure
+  - biopython
+  - mdanalysis
+  - pdbfixer
+
+  # Jupyter
+  - jupyterlab
+  - ipykernel
+
+  # Visualization / utils
+  - seaborn
+  - tqdm
+
+  # Optional but useful
+  - scikit-learn
+
+  - pip
+  - pip:
+      - py3Dmol
+      - nglview
